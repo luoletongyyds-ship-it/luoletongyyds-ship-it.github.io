@@ -200,6 +200,15 @@
     transition:transform .45s var(--ease);
   }
   .portfolio-case .portfolio-link:hover .portfolio-preview img{transform:scale(1.012);}
+  .portfolio-case .portfolio-link .link{
+    min-height:52px;padding:14px 20px;border-radius:12px;background:var(--ink);color:#fff;
+    box-shadow:0 12px 26px rgba(10,13,20,.18);font-size:16px;letter-spacing:.01em;
+    transition:transform .3s var(--ease),box-shadow .3s,background .3s;
+  }
+  .portfolio-case .portfolio-link:hover .link{
+    background:#1c2433;box-shadow:0 16px 34px rgba(10,13,20,.24);transform:translateY(-3px);
+  }
+  .portfolio-case .portfolio-link .link .arr{font-size:19px;color:#fff;}
 
   /* ============ Stack ============ */
   .skill-groups{display:flex;flex-direction:column;gap:16px;}
@@ -331,6 +340,8 @@
     .proj-card .top{flex-direction:column;gap:12px;}
     .portfolio-case{padding-top:14px;}
     .portfolio-case .proj-card{padding:28px 22px;}
+    .portfolio-case .foot{align-items:flex-start;}
+    .portfolio-case .portfolio-link .link{width:100%;justify-content:space-between;}
   }
   @media (prefers-reduced-motion:reduce){
     .orb{animation:none!important;}
