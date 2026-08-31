@@ -189,6 +189,19 @@
   .proj-card .link:hover .arr{transform:translateX(4px);}
   .proj-card .link .arr{transition:transform .3s var(--ease);}
 
+  /* ============ Portfolio case ============ */
+  .portfolio-case{padding:28px 0 0;}
+  .portfolio-case .portfolio-link{display:block;color:inherit;}
+  .portfolio-case .portfolio-preview{
+    margin-top:26px;padding:6px;overflow:hidden;border:1px solid var(--line);
+    border-radius:14px;background:linear-gradient(135deg,#eef3ff 0%,#fff 58%,#eef8f0 100%);
+  }
+  .portfolio-case .portfolio-preview img{
+    display:block;width:100%;border-radius:10px;box-shadow:0 8px 24px rgba(10,13,20,.08);
+    transition:transform .45s var(--ease);
+  }
+  .portfolio-case .portfolio-link:hover .portfolio-preview img{transform:scale(1.012);}
+
   /* ============ Stack ============ */
   .skill-groups{display:flex;flex-direction:column;gap:16px;}
   .skill-row{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);}
@@ -317,6 +330,8 @@
     .cta{padding:60px 28px;}
     .proj-card{padding:32px 26px;}
     .proj-card .top{flex-direction:column;gap:12px;}
+    .portfolio-case{padding-top:14px;}
+    .portfolio-case .proj-card{padding:28px 22px;}
   }
   @media (prefers-reduced-motion:reduce){
     .orb{animation:none!important;}
@@ -392,6 +407,41 @@
     <div class="mq-item"><span class="sep"></span>YouTube</div>
   </div>
 </div>
+
+<!-- ============ Portfolio case ============ -->
+<section id="portfolio-case" class="portfolio-case">
+  <div class="wrap">
+    <article class="proj-card reveal in">
+      <a class="portfolio-link" href="portfolio/geelark/index.html#overview" aria-label="进入 GeeLark Reddit 控制中心作品集 Demo">
+        <div class="top">
+          <div>
+            <div class="no en">/ PORTFOLIO 01</div>
+            <h3>GeeLark Reddit 多账号控制中心</h3>
+            <div class="role"><b>把浏览、评论、发帖和多账号调度变成可观察的安全系统</b></div>
+          </div>
+          <div class="badge en">FLAGSHIP</div>
+        </div>
+        <div class="proj-intro">
+          <b>背景:</b>Reddit 自动化从单账号流程扩展到多账号环境后，需要统一观察账号状态、运行槽位、排队任务、资料状态和安全终态。
+          <br><br>
+          <b>核心能力:</b>用 GeeLark 云手机、ADB、LLM 和 Windows 调度能力，把养号、评论、发帖、验证和诊断收敛为一个可分发的控制中心。
+        </div>
+        <div class="proj-flow">
+          <div class="pf"><b>PAIN</b><span>多账号状态分散；云手机资源存在占用冲突；异常和通知结果难以统一追踪。</span></div>
+          <div class="pf"><b>SOLUTION</b><span>账号表格 + 并发队列 + 人设与事实状态 + 脱敏日志 + 安全运行门禁。</span></div>
+          <div class="pf"><b>IMPACT</b><span>把浏览—分析—评论—发帖流程沉淀为可观察、可隔离、可复用的团队资产。</span></div>
+        </div>
+        <div class="portfolio-preview">
+          <img src="images/geelark-control-center-cover.png" alt="GeeLark Reddit 多账号控制中心总览 Demo 预览">
+        </div>
+        <div class="foot">
+          <div class="tech">GeeLark · ADB · 本地 LLM · SQLite · PySide6 · Windows Task Scheduler</div>
+          <span class="link">进入完整控制中心 Demo <span class="arr">→</span></span>
+        </div>
+      </a>
+    </article>
+  </div>
+</section>
 
 <!-- ============ Capabilities ============ -->
 <section id="capabilities">
