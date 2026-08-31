@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GeeLark Reddit 多账号控制中心静态作品集 Demo">
+  <title>GeeLark Reddit 多账号控制中心 · 作品集 Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-shell">
+    <aside class="sidebar" id="sidebar" aria-label="控制中心导航">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark">L</span>
+        <span><strong>LUO LETONG</strong><small>PORTFOLIO CASE 01</small></span>
+      </a>
+      <div class="demo-label">READ-ONLY CASE STUDY</div>
+      <nav id="primaryNav">
+        <a href="#overview" data-route="overview"><span class="nav-icon">▦</span>总览</a>
+        <a href="#queue" data-route="queue"><span class="nav-icon">⇄</span>队列与并发</a>
+        <a href="#accounts" data-route="accounts"><span class="nav-icon">◎</span>账号管理</a>
+        <a href="#logs" data-route="logs"><span class="nav-icon">≡</span>运行日志</a>
+        <a href="#settings" data-route="settings"><span class="nav-icon">◌</span>个人设置</a>
+        <a href="#diagnostics" data-route="diagnostics"><span class="nav-icon">⌁</span>诊断与安全</a>
+        <a href="#setup" data-route="setup"><span class="nav-icon">✓</span>首次配置向导</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="side-note"><span class="status-dot green"></span><span>演示数据已加载<br><small>不连接任何业务后端</small></span></div>
+        <a class="back-link" href="../../index.html#portfolio-case">← 返回作品集</a>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button id="mobileMenuButton" class="icon-button menu-button" type="button" aria-label="打开导航">☰</button>
+        <div class="topbar-title">
+          <div class="eyebrow">GEELARK REDDIT CONTROL CENTER</div>
+          <h1 id="pageTitle">多账号总览</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="demo-status"><span class="status-dot blue"></span>演示环境 · 只读</span>
+          <button class="icon-button" type="button" data-demo-action="refresh" aria-label="刷新演示状态" title="刷新演示状态">↻</button>
+        </div>
+      </header>
+      <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+      <section id="pageRoot" class="page-root">
+        <noscript>
+          <div class="panel empty-state">
+            <span class="empty-icon">JS</span>
+            <h2>控制中心 Demo</h2>
+            <p>启用 JavaScript 后可以浏览全部页面和只读交互。</p>
+          </div>
+        </noscript>
+      </section>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>
