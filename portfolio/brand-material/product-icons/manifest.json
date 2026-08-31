@@ -1,0 +1,44 @@
+{
+  "Filmora": {
+    "file": "filmora.png",
+    "official_source_page": "https://filmora.wondershare.com/",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/filmora-square.png",
+    "retrieved_at": "2026-07-27"
+  },
+  "Mediaio": {
+    "file": "mediaio.png",
+    "official_source_page": "https://www.media.io/",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/media-io-square.png",
+    "retrieved_at": "2026-07-27"
+  },
+  "Recoverit": {
+    "file": "recoverit.png",
+    "official_source_page": "https://recoverit.wondershare.com/",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/recoverit-square.png",
+    "retrieved_at": "2026-07-27"
+  },
+  "Dr.Fone": {
+    "file": "drfone.png",
+    "official_source_page": "https://drfone.wondershare.com/",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/drfone-square.png",
+    "retrieved_at": "2026-07-27"
+  },
+  "PDFelement": {
+    "file": "pdfelement.png",
+    "official_source_page": "https://pdf.wondershare.com/",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/pdfelement-square.png",
+    "retrieved_at": "2026-07-27"
+  },
+  "Relumi": {
+    "file": "relumi.png",
+    "official_source_page": "https://repairit.wondershare.com/repairit-app.html",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/relumi-square.png",
+    "retrieved_at": "2026-07-27"
+  },
+  "Uniconverter": {
+    "file": "uniconverter.png",
+    "official_source_page": "https://videoconverter.wondershare.com/",
+    "asset_url": "https://neveragain.allstatics.com/2019/assets/icon/logo/uniconverter-square.png",
+    "retrieved_at": "2026-07-27"
+  }
+}
